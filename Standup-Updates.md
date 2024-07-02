@@ -8,8 +8,9 @@ This page is dedicated to recording team updates to prepare for the weekly stand
     * Flesh Out User stories
   * Wayne
     * Update Acceptance Criteria 
-      * change upload client info through file as non-functional
+      * change mass upload client info through files(CSV) as a non-functional project requirement
       * add a get function to access client/intervention data
+      * updated the diagram chart of [frontend design document](https://github.com/CaseManagementAI/CommonAssessmentToolUI/wiki/Design-Document-%E2%80%90-Frontend)
       * create GitHub issues to define tasks
 * PM
   * Mark
