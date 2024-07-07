@@ -35,3 +35,7 @@ This project will be build modularly, with every feature that the user can acces
 *We will run tests with certain cases in which we should expect certain outcomes, and compare those to the results that are actually being produced by the model.
 [TrainModelAPI_SequenceDiagram.pdf](https://github.com/user-attachments/files/16060888/TrainModelAPI_SequenceDiagram.pdf)
 [InterventionAPI_Diagram.pdf](https://github.com/user-attachments/files/16060889/InterventionAPI_Diagram.pdf)
+
+## 8. Dummy Data 
+
+https://docs.google.com/spreadsheets/d/1Rj1I8I5hJp8E83zsdUEn9HbPKMOgpDkCXEKw-eUZUmY/edit?gid=0#gid=0
