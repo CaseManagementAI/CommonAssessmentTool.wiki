@@ -1,10 +1,34 @@
 # Intent
 This page is dedicated to recording team updates to prepare for the weekly standup. All team members should add their updates before the standup. Thus, feel free to update this page as the week progresses.
 
+# Date 7/9/24
+* **Eng**
+  * Marianny
+    
+  * Wayne
+    * Created Navbar component (Tabs: Predictions, Database, Search) 
+    * Created Client Information Form component (Will need to match Marianny's project dummy data)
+    * created a footer component
+
+*  **PM/EM**
+
+    * To do: 
+    * To do: 
+
+
 
 # Date 7/1/24
 * **Eng**
   * Marianny
     * Flesh Out user stories
-* To do: ask about emailing Jarrett
-* To do: 
+  * Wayne
+    * Update Acceptance Criteria
+    * change mass upload client info through files(CSV) as a non-functional project requirement
+    * add a get function to access client/intervention data
+    * updated the diagram chart of [frontend design document](https://github.com/CaseManagementAI/CommonAssessmentToolUI/wiki/Design-Document-%E2%80%90-Frontend)
+    * create GitHub issues to define tasks
+
+*  **PM/EM**
+
+    * To do: ask about emailing Jarrett
+    * To do: 
