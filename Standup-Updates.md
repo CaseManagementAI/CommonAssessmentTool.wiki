@@ -1,6 +1,11 @@
 # Intent
 This page is dedicated to recording team updates to prepare for the weekly standup. All team members should add their updates before the standup. Thus, feel free to update this page as the week progresses.
 
+# Date 7/22/24
+
+* Updated variables with Wayne on 7/15
+* Working on dummy data set, training set, and beginning of API
+
 # Date 7/9/24
 * **Eng**
   * Marianny
