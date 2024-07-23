@@ -6,6 +6,12 @@ This page is dedicated to recording team updates to prepare for the weekly stand
 * Updated variables with Wayne on 7/15
 * Working on dummy data set, training set, and beginning of API
 
+  * Wayne
+    * Created result page for RTW prob. and Recommendation Interventions(back to form, save to CSV/PDF)
+    * Working on form page:
+       * Preserve form data when navigating back to the form
+       * Add a button to clear all inputs on the form page
+
 # Date 7/9/24
 * **Eng**
   * Marianny
