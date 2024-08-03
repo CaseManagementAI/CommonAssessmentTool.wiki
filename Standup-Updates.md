@@ -3,6 +3,12 @@ This page is dedicated to recording team updates to prepare for the weekly stand
 
 # Date 7/22/24
 
+* Wayne
+    * Add a button to clear all inputs on the form page
+    * Tested API post (axios.js) to a local server -> worked
+
+# Date 7/22/24
+
 * Updated variables with Wayne on 7/15
 * Working on dummy data set, training set, and beginning of API
 
