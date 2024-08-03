@@ -1,7 +1,7 @@
 # Intent
 This page is dedicated to recording team updates to prepare for the weekly standup. All team members should add their updates before the standup. Thus, feel free to update this page as the week progresses.
 
-# Date 7/22/24
+# Date 8/2/24
 
 * Wayne
     * Add a button to clear all inputs on the form page
